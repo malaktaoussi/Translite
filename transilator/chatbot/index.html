@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TransLite | Minimal Translation Tool</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-language logo-icon"></i>
+                <h1 class="logo-text">TransLite</h1>
+            </div>
+            <p class="tagline">A minimalist translation tool with sleek animations and professional design.</p>
+        </header>
+
+        <!-- Main Translation Area -->
+        <main class="main-content">
+            <!-- Source Language Card -->
+            <div class="translation-card source-card">
+                <div class="card-header">
+                    <h2 class="card-title">
+                        <i class="fas fa-keyboard"></i> From
+                    </h2>
+                    <div class="language-selector-container">
+                        <select class="language-selector" id="sourceLang">
+                            <option value="auto">Detect Language</option>
+                            <option value="en" selected>English</option>
+                            <option value="es">Spanish</option>
+                            <option value="fr">French</option>
+                            <option value="de">German</option>
+                            <option value="it">Italian</option>
+                            <option value="pt">Portuguese</option>
+                            <option value="ru">Russian</option>
+                            <option value="ja">Japanese</option>
+                            <option value="ko">Korean</option>
+                            <option value="zh">Chinese</option>
+                        </select>
+                        <i class="fas fa-chevron-down selector-icon"></i>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <textarea class="text-area" id="sourceText" placeholder="Enter text to translate...">Hello! Welcome to TransLite, a minimalist translation tool with sleek animations and a beautiful interface.</textarea>
+                    <div class="text-actions">
+                        <button class="text-action-btn" id="clearSource" title="Clear text">
+                            <i class="fas fa-times"></i>
+                        </button>
+                        <button class="text-action-btn" id="speakSource" title="Speak text">
+                            <i class="fas fa-volume-up"></i>
+                        </button>
+                        <button class="text-action-btn" id="pasteSource" title="Paste text">
+                            <i class="fas fa-paste"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="word-count">
+                    <span>Words: <span id="sourceWordCount">0</span></span>
+                    <span>Characters: <span id="sourceCharCount">0</span></span>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button class="swap-btn" id="swapBtn" title="Swap languages">
+                    <i class="fas fa-exchange-alt"></i>
+                </button>
+                <button class="translate-btn" id="translateBtn">
+                    <span>Translate</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <div class="translation-status" id="translationStatus">
+                    Ready to translate
+                </div>
+            </div>
+
+            <!-- Target Language Card -->
+            <div class="translation-card target-card">
+                <div class="card-header">
+                    <h2 class="card-title">
+                        <i class="fas fa-globe"></i> To
+                    </h2>
+                    <div class="language-selector-container">
+                        <select class="language-selector" id="targetLang">
+                            <option value="es">Spanish</option>
+                            <option value="en">English</option>
+                            <option value="fr">French</option>
+                            <option value="de">German</option>
+                            <option value="it">Italian</option>
+                            <option value="pt">Portuguese</option>
+                            <option value="ru">Russian</option>
+                            <option value="ja">Japanese</option>
+                            <option value="ko">Korean</option>
+                            <option value="zh">Chinese</option>
+                            <option value="ar">Arabic</option>
+                        </select>
+                        <i class="fas fa-chevron-down selector-icon"></i>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <div class="text-area translated-text" id="targetText">
+                        ¡Hola! Bienvenido a TransLite, una herramienta de traducción minimalista con animaciones elegantes y una interfaz hermosa.
+                    </div>
+                    <div class="text-actions">
+                        <button class="text-action-btn" id="copyTranslation" title="Copy translation">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                        <button class="text-action-btn" id="speakTranslation" title="Speak translation">
+                            <i class="fas fa-volume-up"></i>
+                        </button>
+                        <button class="text-action-btn" id="shareTranslation" title="Share translation">
+                            <i class="fas fa-share-alt"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="word-count">
+                    <span>Words: <span id="targetWordCount">0</span></span>
+                    <span>Characters: <span id="targetCharCount">0</span></span>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-language"></i>
+                    <span>TransLite</span>
+                </div>
+                <p class="footer-tagline">Simple, fast, and beautiful translation.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy</a>
+                    <a href="#" class="footer-link">Terms</a>
+                    <a href="#" class="footer-link">Contact</a>
+                </div>
+                <div class="footer-copyright">
+                    © 2023 TransLite | Minimal Translation Tool
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
